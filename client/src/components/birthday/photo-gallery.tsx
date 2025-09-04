@@ -8,7 +8,7 @@ export default function PhotoGallery({ onPhotoClick }: PhotoGalleryProps) {
   const memories = [
     {
       id: 1,
-      src: "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
+      src: "https://postimg.cc/zbgGhCrQ?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
       alt: "Birthday celebration",
       caption: "Our first birthday together 💕",
       surprise: { emoji: "📸", title: "Memory Lane", message: "Every photo with you is a treasure!" }
