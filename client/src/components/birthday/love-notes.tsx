@@ -31,7 +31,7 @@ export default function LoveNotes({ onNoteClick }: LoveNotesProps) {
       id: 4,
       emoji: "🎁",
       title: "Your Gift",
-      hiddenMessage: "Your real gift is waiting for you in person... but this website is just the beginning! 🎀"
+      hiddenMessage: "Your real gift is the memories we have created together but i really wanted to gift you something in real 🎀"
     },
     {
       id: 5,

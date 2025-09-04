@@ -69,7 +69,7 @@ export default function HeroSection({ onHeartClick, onCakeInteraction }: HeroSec
             transition={{ duration: 0.8 }}
             data-testid="text-intro"
           >
-            Today is extra special because it's the day my favorite person was born! 
+            Today is extra special because it's my babe's birthday! 
             Click around to discover all the surprises I've prepared just for you...
           </motion.p>
         </div>
