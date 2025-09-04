@@ -49,7 +49,7 @@ export default function LoveNotes({ onNoteClick }: LoveNotesProps) {
 
   const handleNoteClick = (noteId: number, event: React.MouseEvent<HTMLDivElement>) => {
     if (!revealedNotes.has(noteId)) {
-      setRevealedNotes(prev => new Set([...prev, noteId]));
+      setRevealedNotes(prev => new Set([...Array.from(prev), noteId]));
       onNoteClick(event.currentTarget);
     }
   };

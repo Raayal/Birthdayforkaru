@@ -10,7 +10,7 @@ export default function InteractiveCake({ onCandleClick }: InteractiveCakeProps)
   
   const handleCandleClick = (candleIndex: number, event: React.MouseEvent<HTMLDivElement>) => {
     if (!blownCandles.has(candleIndex)) {
-      setBlownCandles(prev => new Set([...prev, candleIndex]));
+      setBlownCandles(prev => new Set([...Array.from(prev), candleIndex]));
       onCandleClick(event.currentTarget);
       
       // Show special message when all candles are blown
