@@ -51,21 +51,6 @@ export default function FinalSurprise({ onFinalSurprise, onSendHearts, onPartyMo
               I Love You So Much! 💖
             </motion.h2>
             
-            {/* Romantic image */}
-            <motion.div 
-              className="mb-8"
-              initial={{ opacity: 0, scale: 0.8 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.8, delay: 0.3 }}
-            >
-              <img 
-                src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
-                alt="Romantic couple"
-                className="rounded-3xl shadow-2xl mx-auto max-w-md w-full"
-                data-testid="img-romantic-couple"
-              />
-            </motion.div>
-
             <motion.div 
               className="bg-white rounded-3xl p-8 shadow-xl border-4 border-accent max-w-2xl mx-auto"
               initial={{ opacity: 0, y: 30 }}
