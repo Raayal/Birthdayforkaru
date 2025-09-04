@@ -1,6 +1,5 @@
 import { useEffect } from "react";
 import HeroSection from "@/components/birthday/hero-section";
-import PhotoGallery from "@/components/birthday/photo-gallery";
 import InteractiveMessages from "@/components/birthday/interactive-messages";
 import LoveNotes from "@/components/birthday/love-notes";
 import FinalSurprise from "@/components/birthday/final-surprise";
@@ -35,8 +34,6 @@ export default function BirthdayPage() {
         onHeartClick={showSurprise}
         onCakeInteraction={triggerHeartBurst}
       />
-      
-      <PhotoGallery onPhotoClick={showSurprise} />
       
       <InteractiveMessages 
         onEmojiClick={showSurprise}
