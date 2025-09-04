@@ -41,7 +41,7 @@ export default function InteractiveMessages({ onEmojiClick, onCelebrate }: Inter
       onEmojiClick({
         emoji: "🎂",
         title: "Another Amazing Year!",
-        message: "25 years of being absolutely incredible! Here's to many more! 🥳"
+        message: "20 years of being absolutely incredible! Here's to many more! 🥳"
       });
     }
   };
@@ -81,7 +81,7 @@ export default function InteractiveMessages({ onEmojiClick, onCelebrate }: Inter
               transition={{ duration: 0.5 }}
               data-testid="button-age-counter"
             >
-              25
+              20
             </motion.div>
             <p className="text-lg text-muted-foreground mt-4 dancing-script" data-testid="text-age-outro">
               years of pure amazingness! ✨
